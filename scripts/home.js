@@ -29,7 +29,7 @@ function showData(err, recipes) {
                     <div class="card m-4" style="width: 18rem; height: 35rem;">
                         <img src="` + recipes[i].image + `"
                             class="card-img-top" alt="...">
-                        <div class="card-body" style="background-color: lavender;">
+                        <div class="card-body" style="background-color: #FFDAB9;">
                             <h3 class="card-title">`+ recipes[i].name + `</h3>
                             <p>
                                 <b>Preparation Time: </b>`+ recipes[i].prepTimeMinutes + ` mins  
@@ -63,7 +63,7 @@ function showSlider(err, recipes) {
         random = Math.floor(Math.random() * recipes.length)
         console.log(random);
         slider.innerHTML = `
-        <h1 class="p-4 text-primary" style="font-family: Playfair Display, serif">Cook with love, serve with joy </h1>
+        <h1 class="p-4" style="font-family: Playfair Display, serif; color: #6E6E6E";>Cook with love, serve with joy </h1>
     <div class="fade p-4">
                 <img src="`+recipes[random].image   +`" style="width:500px; height:300px">
             </div>
