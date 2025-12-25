@@ -6,10 +6,9 @@ TastyBook allows users to browse recipes, sign up, and log in — with user cred
 
 ## 📌 Features
 
-- 🏠 Home page with a welcoming UI  
+- 🏠 Home page
 - 📚 Recipe page displaying available dishes  
 - 🔐 Signup & Login system (credentials stored using cookies)  
-- 📱 Fully responsive using Bootstrap  
 - 🎨 Custom styling using CSS  
 - 📁 Well-structured and modular JS code  
 - ✍🏻 Built for learning and practice
