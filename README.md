@@ -15,23 +15,22 @@ TastyBook allows users to browse recipes, sign up, and log in — with user cred
 
 ---
 
-## 🗂 Project Structure
-
 TastyBook/
-├── scripts/
-│ ├── cookiesLibrary.js
-│ ├── home.js
-│ ├── login.js
-│ │── recipe.js
-│ └── signup.js
-├── styles/
-│ ├── home.css
-│ └── main.css
+├── 📂 scripts/
+│   ├── cookiesLibrary.js
+│   ├── home.js
+│   ├── login.js
+│   ├── recipe.js
+│   └── signup.js
+│
+├── 📂 styles/
+│   ├── home.css
+│   └── main.css
+│
 ├── home.html
 ├── index.html
 ├── recipe.html
 └── signup.html
-
 
 ---
 
