@@ -11,7 +11,6 @@ function getRecipes(showData) {
             data = JSON.parse(data)
             recipes = data.recipes;
             showData(null, recipes)
-            console.log(recipes);
             
         }
     }
@@ -19,7 +18,6 @@ function getRecipes(showData) {
 getRecipes(showData)
 
 function showData(err, recipes) {
-    console.log(recipes);
     
     const queryString = window.location.search
     const urlParams = new URLSearchParams(queryString)

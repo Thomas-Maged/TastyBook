@@ -3,7 +3,6 @@ export let setCookie = (username, pass)=>{
 }
 
 export let getAllCookies = ()=>{
-    console.log(document.cookie);
     let cookies = document.cookie.split(";")
     let cookiesArr = []
     cookies.map((c)=>{

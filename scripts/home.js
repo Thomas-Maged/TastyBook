@@ -61,7 +61,6 @@ function showSlider(err, recipes) {
     let slider = document.getElementById('slider')
     setInterval(() => {
         random = Math.floor(Math.random() * recipes.length)
-        console.log(random);
         slider.innerHTML = `
         <h1 class="p-4" style="font-family: Playfair Display, serif; color: #6E6E6E";>Cook with love, serve with joy </h1>
     <div class="fade p-4">
