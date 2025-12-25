@@ -1,4 +1,4 @@
-//? Get all the recipes from the API and shoe them on the screen
+//? Get all the recipes from the API and show them on the screen
 let recipes;
 function getRecipes(showData, showSlider) {
     let url = "https://dummyjson.com/recipes";
@@ -25,7 +25,7 @@ function showData(err, recipes) {
     for (let i = 0; i < recipes.length; i++) {
         mainDiv.innerHTML += `
 <div class="col offset-sm-1">
-                <a href="#" style="text-decoration: none;">
+                <a href="./recipe.html?id=`+i+`" style="text-decoration: none;">
                     <div class="card m-4" style="width: 18rem; height: 35rem;">
                         <img src="` + recipes[i].image + `"
                             class="card-img-top" alt="...">
@@ -55,6 +55,7 @@ function showData(err, recipes) {
 }
 
 
+//? Slider
 function showSlider(err, recipes) {
     let random;
     let slider = document.getElementById('slider')
@@ -62,7 +63,7 @@ function showSlider(err, recipes) {
         random = Math.floor(Math.random() * recipes.length)
         console.log(random);
         slider.innerHTML = `
-        <h1 class="p-4 text-primary">Cook with love, serve with joy </h1>
+        <h1 class="p-4 text-primary" style="font-family: Playfair Display, serif">Cook with love, serve with joy </h1>
     <div class="fade p-4">
                 <img src="`+recipes[random].image   +`" style="width:500px; height:300px">
             </div>
