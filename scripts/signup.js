@@ -1,9 +1,4 @@
 import * as cookiesLib from './cookiesLibrary.js'
-cookiesLib.setCookie("thomas-maged", "1234")
-cookiesLib.setCookie("thomas", "555")
-
-
-
 
 document.getElementById("signUpbtn").addEventListener('click', signUp);
 
